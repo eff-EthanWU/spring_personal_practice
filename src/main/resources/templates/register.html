@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Register</title>
+</head>
+<body>
+	
+	<table border="1">
+		<tr><td>No.</td><td>Purchase date</td><td>Purchase name</td><td>Purchase number</td><td>Content</td></tr>
+				<tr th:each="p, stat : ${list}">
+					<td th:text="${stat.count}"></td>
+					<td th:text="${p.date}"></td>
+					<td th:text="${p.name}"></td>
+					<td th:text="${p.num}"></td>
+					<td th:utext="${p.content}"></td>
+				</tr>
+			
+	</table>
+	
+	<br>
+	
+	<form action="/Selection" method="get" >
+		<input type="number" name = "recode">
+		<button>send</button>
+	</form>
+	
+	<form action="/index" method="get">
+		<button>ToMain</button>
+	</form>
+
+</body>
+</html>

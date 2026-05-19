@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Index</title>
+</head>
+<body>
+	<h1>Choose the service</h1>
+	
+	
+	<form action="/index" method="post">
+		<input type="date" name="date" placeholder="DateOfPurchase"><br>
+		<input type="text" name="name" placeholder="ProductName"><br>
+		<input type="number" name="num" placeholder="NumberOfPurchase"><br>
+		<textarea name="content"></textarea><br>
+		<button>Send</button>
+		
+	</form>
+	
+	<form action="/record" method="get">
+			<button>ToRecord</button>
+		</form>
+	
+
+	
+
+</body>
+</html>
